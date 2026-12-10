@@ -133,7 +133,7 @@ Every package and its purpose is listed in [`docs/packages.md`](docs/packages.md
 | The TV never asks *Allow USB debugging* | Turn USB debugging off and on again on the TV, then rerun the tool. |
 | The TV's IP address changed | Type the new IP when the tool asks. |
 | adb download fails | Download [SDK Platform-Tools for Windows](https://developer.android.com/tools/releases/platform-tools), extract it into the tool's folder, and run the tool again. |
-| Something stopped working | Use option **3** to restore the related app, or option **4** to restore everything. Then restart the TV. |
+| Something stopped working | Use option **3** to restore the related app, or option **4** to restore everything. Then restart the TV. Please also [report the problem](https://github.com/adeelahmed83q/tcl-androidtv-debloat/issues/new?template=bug-report.yml) so the lists can be fixed. |
 
 ---
 
@@ -147,8 +147,8 @@ Every package and its purpose is listed in [`docs/packages.md`](docs/packages.md
 | TCL Roku TV, Fire TV Edition, Linux-based TVs | Not supported |
 
 Apps that aren't on your TV are skipped automatically, so running the tool on a different model is harmless.
-If it works on your TV, please [open an issue](https://github.com/adeelahmed83q/tcl-androidtv-debloat/issues)
-with the model name so it can be added here.
+If it works on your TV, please [report it here](https://github.com/adeelahmed83q/tcl-androidtv-debloat/issues/new?template=works-on-my-tv.yml)
+so it can be added to this table.
 
 ---
 

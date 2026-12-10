@@ -1,0 +1,55 @@
+name: Works on my TV
+description: Report a TV model where the tool worked, so it can be added to the compatibility list.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! The tool prints your TV's brand, model and Android version right after it connects
+        (for example: `Connected: TCL BeyondTV, Android 11`).
+  - type: input
+    id: model
+    attributes:
+      label: TV model
+      description: As shown by the tool after "Connected:", plus the model on the TV's sticker or box if you know it.
+      placeholder: "TCL BeyondTV / 55P615"
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "11"
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Country / region
+      placeholder: "Pakistan"
+  - type: checkboxes
+    id: options
+    attributes:
+      label: Options you used
+      options:
+        - label: "1  Recommended clean-up"
+        - label: "2  Optional apps"
+        - label: "3  Restore selected apps"
+        - label: "4  Restore all changes"
+  - type: textarea
+    id: skipped
+    attributes:
+      label: Apps shown as [skipped]
+      description: Optional. Copy the lines that said "[skipped] ... not installed on this TV".
+      render: text
+  - type: input
+    id: ram
+    attributes:
+      label: Free memory before and after (option 5)
+      description: Optional, after restarting the TV.
+      placeholder: "420 MB -> 610 MB"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Anything that stopped working, or any app you think should be added to the lists.

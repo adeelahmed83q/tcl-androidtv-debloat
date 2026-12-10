@@ -1,0 +1,67 @@
+name: Problem report
+description: Something didn't work or the TV behaves differently after using the tool.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry about that. Most problems can be fixed right away with **option 3** (restore selected apps) or
+        **option 4** (restore all changes), followed by a TV restart. Please still report it so the lists can be fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: "After option 1 and a restart, the Source button no longer opens the input list."
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: TV model and Android version
+      description: As shown by the tool after "Connected:".
+      placeholder: "TCL BeyondTV, Android 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: Where did it go wrong?
+      options:
+        - Downloading adb
+        - Connecting to the TV
+        - "Option 1: Recommended clean-up"
+        - "Option 2: Optional apps"
+        - "Option 3: Restore selected apps"
+        - "Option 4: Restore all changes"
+        - "Option 5: Memory status"
+        - After restarting the TV
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Console output
+      description: Copy the text from the tool's window (right-click the title bar > Edit > Select All, then Enter).
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Change log
+      description: Paste the contents of `reports\changes-log.txt` from the tool's folder. It lists every app the tool disabled or enabled.
+      render: text
+  - type: dropdown
+    id: fixed
+    attributes:
+      label: Did option 3 or 4 fix it?
+      options:
+        - Didn't try
+        - Yes
+        - No
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
