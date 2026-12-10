@@ -1,0 +1,8 @@
+# Created when you run the tool: app-list backup and change log
+reports/
+# Your TV's IP address
+config.local.bat
+# Google's adb, downloaded automatically on first run
+platform-tools/
+# Personal files
+private/

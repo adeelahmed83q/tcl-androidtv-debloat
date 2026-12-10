@@ -1,0 +1,3 @@
+# Batch files must keep Windows line endings or cmd mis-parses labels
+*.bat text eol=crlf
+*.md text eol=lf
